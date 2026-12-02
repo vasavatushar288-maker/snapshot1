@@ -1,0 +1,11 @@
+# SNAPSHOT roadmap
+- [x] Authentic camera catalog and three-slide storefront.
+- [x] Select and add genuine accessories with illustrative INR prices (owner delegated selection).
+- [x] Product search, filters, details, categories, accessories, wishlist, comparison and setup builder.
+- [x] Real Shopify cart, coupon and checkout.
+- [x] Cloud accounts and secure SNAP AI.
+- [x] Display the supplied support email on Contact and the footer.
+- [x] Contact, newsletter, account, Shopify order-account access and informational pages.
+- [x] Complete final shopping-rule tests and mobile cart verification (15 tests passed; signed-in test customer flow verified).
+- [ ] Launch readiness: owner must verify prices, photography usage rights, legal policies, inventory, shipping, checkout branding and payment-provider setup. No live payment tested or enabled.
+- [ ] Facebook and X sign-in: blocked by unsupported Lovable Cloud providers; email and Google implemented.
